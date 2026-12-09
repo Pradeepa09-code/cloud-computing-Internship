@@ -1,0 +1,77 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="ZHieRBPTsv_9GdkpymrV">
+    <mxGraphModel dx="958" dy="637" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_XiUAZmMp8QilOmxht4c-12" edge="1" parent="1" source="_XiUAZmMp8QilOmxht4c-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="_XiUAZmMp8QilOmxht4c-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mfSNuRJ_0SHY2m4dzOUl-1" edge="1" parent="1" source="_XiUAZmMp8QilOmxht4c-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="_XiUAZmMp8QilOmxht4c-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mfSNuRJ_0SHY2m4dzOUl-4" edge="1" parent="1" source="_XiUAZmMp8QilOmxht4c-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="_XiUAZmMp8QilOmxht4c-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_XiUAZmMp8QilOmxht4c-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#CCFFFF;gradientColor=#AFCFFF;" value="&lt;p&gt;&lt;strong&gt;USERS&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;1,000 Visitors / Day&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="380" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="_XiUAZmMp8QilOmxht4c-11" edge="1" parent="1" source="_XiUAZmMp8QilOmxht4c-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="_XiUAZmMp8QilOmxht4c-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mfSNuRJ_0SHY2m4dzOUl-3" edge="1" parent="1" source="_XiUAZmMp8QilOmxht4c-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="_XiUAZmMp8QilOmxht4c-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_XiUAZmMp8QilOmxht4c-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#C3ABD0;gradientColor=#CBB6FF;" value="&lt;div&gt;LOAD BALANCER&lt;/div&gt;&lt;div&gt;AWS Application Load Balancer (ALB)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="380" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="_XiUAZmMp8QilOmxht4c-15" edge="1" parent="1" source="_XiUAZmMp8QilOmxht4c-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;strokeColor=#1A1A1A;strokeWidth=2;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;curved=0;" target="_XiUAZmMp8QilOmxht4c-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="470" y="460" />
+              <mxPoint x="580" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_XiUAZmMp8QilOmxht4c-16" edge="1" parent="1" source="_XiUAZmMp8QilOmxht4c-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;strokeColor=#1A1A1A;strokeWidth=2;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;flowAnimation=0;curved=0;">
+          <mxGeometry relative="1" x="-0.2" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="460" />
+              <mxPoint x="310" y="460" />
+            </Array>
+            <mxPoint x="310" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_XiUAZmMp8QilOmxht4c-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#CCFFCC;gradientColor=#A9E2BE;" value="&lt;div&gt;WEB SERVERS&lt;/div&gt;&lt;div&gt;Amazon EC2&lt;/div&gt;&lt;div&gt;EC2 Auto Scaling&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="380" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="_XiUAZmMp8QilOmxht4c-17" edge="1" parent="1" source="_XiUAZmMp8QilOmxht4c-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#000000;strokeWidth=2;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;curved=0;" target="_XiUAZmMp8QilOmxht4c-10">
+          <mxGeometry relative="1" x="0.0625" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="580" />
+              <mxPoint x="430" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_XiUAZmMp8QilOmxht4c-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFB366;gradientColor=#FFD09A;" value="&lt;div&gt;DATABASE&lt;/div&gt;&lt;div&gt;Amazon RDS&lt;/div&gt;&lt;div&gt;Customer &amp;amp; Order Details&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="120" x="250" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="_XiUAZmMp8QilOmxht4c-19" edge="1" parent="1" source="_XiUAZmMp8QilOmxht4c-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#1A1A1A;strokeWidth=2;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;curved=0;" target="_XiUAZmMp8QilOmxht4c-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_XiUAZmMp8QilOmxht4c-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFCCE6;gradientColor=#F5BBD3;" value="&lt;div&gt;FILE STORAGE&lt;/div&gt;&lt;div&gt;Amazon S3&lt;/div&gt;&lt;div&gt;Product Images &amp;amp; Files&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="120" x="520" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="_XiUAZmMp8QilOmxht4c-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#CCCCCC;gradientColor=#C8CFDA;" value="&lt;div&gt;BACKUPS&lt;/div&gt;&lt;div&gt;AWS Backup&lt;/div&gt;&lt;div&gt;RDS Automated Backups&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="380" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="_XiUAZmMp8QilOmxht4c-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;fontColor=#1B1F24;" value="&lt;strong&gt;&lt;font&gt;CLOUD ARCHITECTURE – ONLINE STORE&lt;/font&gt;&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="30" width="420" x="250" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="mfSNuRJ_0SHY2m4dzOUl-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;code&gt;AWS-Based Architecture for a Scalable Online Store&lt;/code&gt;" vertex="1">
+          <mxGeometry height="30" width="450" x="235" y="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
